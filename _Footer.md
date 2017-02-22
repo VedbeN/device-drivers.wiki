@@ -1,1 +1,1 @@
-For more details and options please visit: developer.evotor.ru
+For more details and options please visit: https://developer.evotor.ru
